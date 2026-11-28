@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "key": "ozbargain|https://www.ozbargain.com.au/node/984696|",
-      "ts": 1795278273280
-    },
-    {
       "key": "jbhifi|https://www.jbhifi.com.au/products/samsung-galaxy-watch-ultra2-47mm-titanium-grey-marine-black|$1299.00",
       "ts": 1795310357611
     },
@@ -199,6 +195,10 @@
     {
       "key": "ozbargain|https://www.ozbargain.com.au/node/986305|",
       "ts": 1795856648574
+    },
+    {
+      "key": "ozbargain|https://www.ozbargain.com.au/node/986345|",
+      "ts": 1795885942996
     }
   ]
 }
