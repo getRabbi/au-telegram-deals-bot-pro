@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "key": "jbhifi|https://www.jbhifi.com.au/products/ryze-element-smart-ring-size-8-black|$349.00",
-      "ts": 1795804110829
-    },
-    {
-      "key": "ozbargain|https://www.ozbargain.com.au/node/986170|",
-      "ts": 1795804115847
-    },
-    {
       "key": "jbhifi|https://www.jbhifi.com.au/products/gift-card-digital-500|$25.00",
       "ts": 1795835976415
     },
@@ -231,6 +223,14 @@
     {
       "key": "ozbargain|https://www.ozbargain.com.au/node/987449|",
       "ts": 1796405234230
+    },
+    {
+      "key": "jbhifi|https://www.jbhifi.com.au/products/ryze-element-smart-ring-size-8-black|$349.00",
+      "ts": 1796439330264
+    },
+    {
+      "key": "ozbargain|https://www.ozbargain.com.au/node/987510|",
+      "ts": 1796439335706
     }
   ]
 }
