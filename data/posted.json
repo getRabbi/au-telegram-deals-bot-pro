@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "key": "jbhifi|https://www.jbhifi.com.au/products/logitech-mx-creative-console-graphite|$349.00",
-      "ts": 1796405229093
-    },
-    {
-      "key": "ozbargain|https://www.ozbargain.com.au/node/987449|",
-      "ts": 1796405234230
-    },
-    {
       "key": "jbhifi|https://www.jbhifi.com.au/products/ryze-element-smart-ring-size-8-black|$349.00",
       "ts": 1796439330264
     },
@@ -199,6 +191,14 @@
     {
       "key": "ozbargain|https://www.ozbargain.com.au/node/988566|",
       "ts": 1797007480410
+    },
+    {
+      "key": "jbhifi|https://www.jbhifi.com.au/products/logitech-mx-creative-console-graphite|$349.00",
+      "ts": 1797040560658
+    },
+    {
+      "key": "ozbargain|https://www.ozbargain.com.au/node/988597|",
+      "ts": 1797040565847
     }
   ]
 }
