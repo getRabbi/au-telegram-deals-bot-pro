@@ -1,26 +1,6 @@
 {
   "posted": [
     {
-      "key": "jbhifi|https://www.jbhifi.com.au/products/samsung-galaxy-a57-5g-128gb-awesome-lilac|$699.00",
-      "ts": 1796895410272
-    },
-    {
-      "key": "ozbargain|https://www.ozbargain.com.au/node/988353|",
-      "ts": 1796895415458
-    },
-    {
-      "key": "jbhifi|https://www.jbhifi.com.au/products/camp-snap-cs-8-digital-video-camera|$248.00",
-      "ts": 1796895420491
-    },
-    {
-      "key": "jbhifi|https://www.jbhifi.com.au/products/dji-osmo-action-6-adventure-combo|$839.00",
-      "ts": 1796895425773
-    },
-    {
-      "key": "jbhifi|https://www.jbhifi.com.au/products/ninja-woodfire-electric-bbq-grill-smoker-with-smart-probe|$697.00",
-      "ts": 1796895430786
-    },
-    {
       "key": "jbhifi|https://www.jbhifi.com.au/products/samsung-galaxy-s26-5g-256gb-cobalt-violet|$150",
       "ts": 1796954497821
     },
@@ -387,6 +367,22 @@
     {
       "key": "amazonau|b09kx3p878|$159.52",
       "ts": 1797492898319
+    },
+    {
+      "key": "jbhifi|https://www.jbhifi.com.au/products/camp-snap-cs-8-digital-video-camera|$248.00",
+      "ts": 1797554107813
+    },
+    {
+      "key": "ozbargain|https://www.ozbargain.com.au/node/989468|",
+      "ts": 1797554113006
+    },
+    {
+      "key": "jbhifi|https://www.jbhifi.com.au/products/dji-osmo-action-6-adventure-combo|$839.00",
+      "ts": 1797554118205
+    },
+    {
+      "key": "jbhifi|https://www.jbhifi.com.au/products/ninja-woodfire-electric-bbq-grill-smoker-with-smart-probe|$697.00",
+      "ts": 1797554123363
     }
   ]
 }
