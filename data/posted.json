@@ -1,42 +1,6 @@
 {
   "posted": [
     {
-      "key": "amazonau|b09pz8g5xq|$254.52",
-      "ts": 1796986860639
-    },
-    {
-      "key": "jbhifi|https://www.jbhifi.com.au/products/skylight-15-smart-family-calendar-w-disney-mode|$529.00",
-      "ts": 1796986865878
-    },
-    {
-      "key": "ozbargain|https://www.ozbargain.com.au/node/988533|",
-      "ts": 1796986871133
-    },
-    {
-      "key": "amazonau|b09pz73fd4|$275.99",
-      "ts": 1796986877808
-    },
-    {
-      "key": "amazonau|b0bhwt7n8p|$42.34",
-      "ts": 1796986884749
-    },
-    {
-      "key": "amazonau|b0d9wtfdbf|$317.73",
-      "ts": 1796986891409
-    },
-    {
-      "key": "jbhifi|https://www.jbhifi.com.au/products/tefal-dolci-ice-cream-maker-nesquik-bundle-rise|$247.00",
-      "ts": 1796986896645
-    },
-    {
-      "key": "jbhifi|https://www.jbhifi.com.au/products/google-tv-streamer-4k|$219.00",
-      "ts": 1796986902017
-    },
-    {
-      "key": "jbhifi|https://www.jbhifi.com.au/products/jb-hi-fi-mobile-pre-paid-sim-1|$39.00",
-      "ts": 1796986907237
-    },
-    {
       "key": "jbhifi|https://www.jbhifi.com.au/products/cd-various-so-fresh-best-of-2026-cd|$24.99",
       "ts": 1797007475282
     },
@@ -383,6 +347,22 @@
     {
       "key": "jbhifi|https://www.jbhifi.com.au/products/meta-quest-3s-128gb|$499.00",
       "ts": 1797577082288
+    },
+    {
+      "key": "amazonau|b0gyt5xj7n|$65.07",
+      "ts": 1797607495468
+    },
+    {
+      "key": "jbhifi|https://www.jbhifi.com.au/products/google-tv-streamer-4k|$219.00",
+      "ts": 1797607500704
+    },
+    {
+      "key": "ozbargain|https://www.ozbargain.com.au/node/989563|",
+      "ts": 1797607506152
+    },
+    {
+      "key": "amazonau|b0d6fzwdcg|$3990",
+      "ts": 1797607511526
     }
   ]
 }
