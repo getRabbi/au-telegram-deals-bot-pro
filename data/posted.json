@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "key": "jbhifi|https://www.jbhifi.com.au/products/skylight-15-smart-family-calendar-w-disney-mode|$398.00",
-      "ts": 1797090392085
-    },
-    {
-      "key": "ozbargain|https://www.ozbargain.com.au/node/988658|",
-      "ts": 1797090397217
-    },
-    {
       "key": "amazonau|b09bc1s4xl|$3.15",
       "ts": 1797122305753
     },
@@ -387,6 +379,10 @@
     {
       "key": "jbhifi|https://www.jbhifi.com.au/products/gift-card-digital-500|$25.00",
       "ts": 1797691540339
+    },
+    {
+      "key": "ozbargain|https://www.ozbargain.com.au/node/989703|",
+      "ts": 1797724406644
     }
   ]
 }
