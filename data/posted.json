@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "key": "ozbargain|https://www.ozbargain.com.au/node/988890|",
-      "ts": 1797240686564
-    },
-    {
-      "key": "ozbargain|https://www.ozbargain.com.au/node/988931|",
-      "ts": 1797264656377
-    },
-    {
       "key": "amazonau|b09w6fdnq2|$1",
       "ts": 1797313528207
     },
@@ -391,6 +383,10 @@
     {
       "key": "amazonau|b00kg8bl1s|$71.09",
       "ts": 1797838588064
+    },
+    {
+      "key": "ozbargain|https://www.ozbargain.com.au/node/989941|",
+      "ts": 1797876852662
     }
   ]
 }
