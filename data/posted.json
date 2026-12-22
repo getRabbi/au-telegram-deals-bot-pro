@@ -1,34 +1,6 @@
 {
   "posted": [
     {
-      "key": "amazonau|b09w6fdnq2|$1",
-      "ts": 1797313528207
-    },
-    {
-      "key": "jbhifi|https://www.jbhifi.com.au/products/samsung-galaxy-s25-ultra-256gb-titanium-black|$1387.00",
-      "ts": 1797313533362
-    },
-    {
-      "key": "ozbargain|https://www.ozbargain.com.au/node/989037|",
-      "ts": 1797313538483
-    },
-    {
-      "key": "amazonau|b0fbql58b9|$210.78",
-      "ts": 1797313544838
-    },
-    {
-      "key": "amazonau|b0dndshm82|$91.02",
-      "ts": 1797313551154
-    },
-    {
-      "key": "amazonau|b0045o174a|$148.63",
-      "ts": 1797313557734
-    },
-    {
-      "key": "jbhifi|https://www.jbhifi.com.au/products/apple-macbook-neo-13-inch-with-a18-pro-chip-256gb-8gb-citrus|$1049.00",
-      "ts": 1797313562854
-    },
-    {
       "key": "amazonau|b0dp9dl8my|$52.68",
       "ts": 1797348575874
     },
@@ -399,6 +371,14 @@
     {
       "key": "jbhifi|https://www.jbhifi.com.au/products/lg-75-qned86b-evo-ai-mini-led-4k-smart-tv-2026|$1486.00",
       "ts": 1797907304358
+    },
+    {
+      "key": "jbhifi|https://www.jbhifi.com.au/products/apple-macbook-neo-13-inch-with-a18-pro-chip-256gb-8gb-citrus|$1049.00",
+      "ts": 1797925367479
+    },
+    {
+      "key": "ozbargain|https://www.ozbargain.com.au/node/990038|",
+      "ts": 1797925372525
     }
   ]
 }
