@@ -1,54 +1,6 @@
 {
   "posted": [
     {
-      "key": "amazonau|b00b9iopye|$3054",
-      "ts": 1797472349510
-    },
-    {
-      "key": "jbhifi|https://www.jbhifi.com.au/products/samsung-galaxy-watch-ultra2-47mm-titanium-grey-marine-black|$909.00",
-      "ts": 1797472354708
-    },
-    {
-      "key": "ozbargain|https://www.ozbargain.com.au/node/989329|",
-      "ts": 1797472360055
-    },
-    {
-      "key": "jbhifi|https://www.jbhifi.com.au/products/huawei-watch-gt-7-46mm-black-easycross-fluoroelastomer-strap|$367.00",
-      "ts": 1797472365253
-    },
-    {
-      "key": "jbhifi|https://www.jbhifi.com.au/products/cygnett-boost-10k-v4-power-bank-black|$47.96",
-      "ts": 1797472370629
-    },
-    {
-      "key": "amazonau|b0f7wfn467|$86.13",
-      "ts": 1797472377642
-    },
-    {
-      "key": "amazonau|b0g1hln13y|$40.50",
-      "ts": 1797472384757
-    },
-    {
-      "key": "amazonau|b0c7cpyjs6|$117.49",
-      "ts": 1797492875334
-    },
-    {
-      "key": "ozbargain|https://www.ozbargain.com.au/node/989375|",
-      "ts": 1797492880357
-    },
-    {
-      "key": "amazonau|b0c7cm5zcd|$116.99",
-      "ts": 1797492886879
-    },
-    {
-      "key": "amazonau|b01eox0b4s|$3751",
-      "ts": 1797492892604
-    },
-    {
-      "key": "amazonau|b09kx3p878|$159.52",
-      "ts": 1797492898319
-    },
-    {
       "key": "jbhifi|https://www.jbhifi.com.au/products/camp-snap-cs-8-digital-video-camera|$248.00",
       "ts": 1797554107813
     },
@@ -299,6 +251,26 @@
     {
       "key": "jbhifi|https://www.jbhifi.com.au/products/logitech-mx-creative-console-graphite|$297.00",
       "ts": 1798075787936
+    },
+    {
+      "key": "jbhifi|https://www.jbhifi.com.au/products/huawei-watch-gt-7-46mm-black-easycross-fluoroelastomer-strap|$367.00",
+      "ts": 1798097887291
+    },
+    {
+      "key": "ozbargain|https://www.ozbargain.com.au/node/990314|",
+      "ts": 1798097892541
+    },
+    {
+      "key": "jbhifi|https://www.jbhifi.com.au/products/cygnett-boost-10k-v4-power-bank-black|$47.96",
+      "ts": 1798097897767
+    },
+    {
+      "key": "jbhifi|https://www.jbhifi.com.au/products/cd-various-so-fresh-best-of-2026-cd|$19.99",
+      "ts": 1798097903008
+    },
+    {
+      "key": "jbhifi|https://www.jbhifi.com.au/products/samsung-galaxy-watch-ultra2-47mm-titanium-grey-marine-black|$909.00",
+      "ts": 1798097908234
     }
   ]
 }
