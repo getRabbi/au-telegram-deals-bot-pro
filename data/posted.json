@@ -1,22 +1,6 @@
 {
   "posted": [
     {
-      "key": "amazonau|b0gyt5xj7n|$65.07",
-      "ts": 1797607495468
-    },
-    {
-      "key": "jbhifi|https://www.jbhifi.com.au/products/google-tv-streamer-4k|$219.00",
-      "ts": 1797607500704
-    },
-    {
-      "key": "ozbargain|https://www.ozbargain.com.au/node/989563|",
-      "ts": 1797607506152
-    },
-    {
-      "key": "amazonau|b0d6fzwdcg|$3990",
-      "ts": 1797607511526
-    },
-    {
       "key": "amazonau|b09zvmm5kg|$127.52",
       "ts": 1797640442048
     },
@@ -287,6 +271,14 @@
     {
       "key": "jbhifi|https://www.jbhifi.com.au/products/sony-1000x-the-collexion-wireless-noise-cancelling-headphones-black|$719.00",
       "ts": 1798185055989
+    },
+    {
+      "key": "jbhifi|https://www.jbhifi.com.au/products/google-tv-streamer-4k|$219.00",
+      "ts": 1798214410827
+    },
+    {
+      "key": "ozbargain|https://www.ozbargain.com.au/node/990463|",
+      "ts": 1798214415991
     }
   ]
 }
