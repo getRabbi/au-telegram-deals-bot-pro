@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "key": "jbhifi|https://www.jbhifi.com.au/products/logitech-mx-creative-console-graphite|$349.00",
-      "ts": 1797662328356
-    },
-    {
-      "key": "ozbargain|https://www.ozbargain.com.au/node/989644|",
-      "ts": 1797662333577
-    },
-    {
       "key": "amazonau|b000tcv7tw|$9.21",
       "ts": 1797691499974
     },
@@ -275,6 +267,10 @@
     {
       "key": "ozbargain|https://www.ozbargain.com.au/node/990534|",
       "ts": 1798247515080
+    },
+    {
+      "key": "ozbargain|https://www.ozbargain.com.au/node/990636|",
+      "ts": 1798270276104
     }
   ]
 }
