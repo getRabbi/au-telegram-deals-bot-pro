@@ -1,18 +1,6 @@
 {
   "posted": [
     {
-      "key": "jbhifi|https://www.jbhifi.com.au/products/samsung-85-qn70h-neo-qled-4k-mini-led-smart-ai-tv-2026|$1945.00",
-      "ts": 1797907294199
-    },
-    {
-      "key": "ozbargain|https://www.ozbargain.com.au/node/989996|",
-      "ts": 1797907299293
-    },
-    {
-      "key": "jbhifi|https://www.jbhifi.com.au/products/lg-75-qned86b-evo-ai-mini-led-4k-smart-tv-2026|$1486.00",
-      "ts": 1797907304358
-    },
-    {
       "key": "jbhifi|https://www.jbhifi.com.au/products/apple-macbook-neo-13-inch-with-a18-pro-chip-256gb-8gb-citrus|$1049.00",
       "ts": 1797925367479
     },
@@ -207,6 +195,14 @@
     {
       "key": "ozbargain|https://www.ozbargain.com.au/node/990939|",
       "ts": 1798486103862
+    },
+    {
+      "key": "jbhifi|https://www.jbhifi.com.au/products/samsung-85-qn70h-neo-qled-4k-mini-led-smart-ai-tv-2026|$1945.00",
+      "ts": 1798515791650
+    },
+    {
+      "key": "ozbargain|https://www.ozbargain.com.au/node/990995|",
+      "ts": 1798515796723
     }
   ]
 }
