@@ -1,22 +1,6 @@
 {
   "posted": [
     {
-      "key": "jbhifi|https://www.jbhifi.com.au/products/garmin-fenix-9-pro-inreach-51mm-carbon-grey-dlc-titanium-with-black-pebble-grey-silicone-band|$2149.00",
-      "ts": 1797955890310
-    },
-    {
-      "key": "ozbargain|https://www.ozbargain.com.au/node/990076|",
-      "ts": 1797955895577
-    },
-    {
-      "key": "jbhifi|https://www.jbhifi.com.au/products/jbl-cove-x1-connected-wifi-speaker-black|$649.00",
-      "ts": 1797955900641
-    },
-    {
-      "key": "jbhifi|https://www.jbhifi.com.au/products/jbl-cove-p1-connected-wifi-speaker-black|$599.00",
-      "ts": 1797955905730
-    },
-    {
       "key": "ozbargain|https://www.ozbargain.com.au/node/990114|",
       "ts": 1797989095826
     },
@@ -199,6 +183,22 @@
     {
       "key": "ozbargain|https://www.ozbargain.com.au/node/991019|",
       "ts": 1798533379023
+    },
+    {
+      "key": "jbhifi|https://www.jbhifi.com.au/products/garmin-fenix-9-pro-inreach-51mm-carbon-grey-dlc-titanium-with-black-pebble-grey-silicone-band|$2149.00",
+      "ts": 1798562911186
+    },
+    {
+      "key": "ozbargain|https://www.ozbargain.com.au/node/991048|",
+      "ts": 1798562916281
+    },
+    {
+      "key": "jbhifi|https://www.jbhifi.com.au/products/jbl-cove-x1-connected-wifi-speaker-black|$649.00",
+      "ts": 1798562921496
+    },
+    {
+      "key": "jbhifi|https://www.jbhifi.com.au/products/jbl-cove-p1-connected-wifi-speaker-black|$599.00",
+      "ts": 1798562926829
     }
   ]
 }
