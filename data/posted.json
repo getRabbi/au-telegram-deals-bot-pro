@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "key": "jbhifi|https://www.jbhifi.com.au/products/apple-macbook-neo-13-inch-with-a18-pro-chip-256gb-8gb-citrus|$1049.00",
-      "ts": 1797925367479
-    },
-    {
-      "key": "ozbargain|https://www.ozbargain.com.au/node/990038|",
-      "ts": 1797925372525
-    },
-    {
       "key": "jbhifi|https://www.jbhifi.com.au/products/garmin-fenix-9-pro-inreach-51mm-carbon-grey-dlc-titanium-with-black-pebble-grey-silicone-band|$2149.00",
       "ts": 1797955890310
     },
@@ -203,6 +195,10 @@
     {
       "key": "ozbargain|https://www.ozbargain.com.au/node/990995|",
       "ts": 1798515796723
+    },
+    {
+      "key": "ozbargain|https://www.ozbargain.com.au/node/991019|",
+      "ts": 1798533379023
     }
   ]
 }
