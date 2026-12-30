@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "key": "ozbargain|https://www.ozbargain.com.au/node/990114|",
-      "ts": 1797989095826
-    },
-    {
       "key": "jbhifi|https://www.jbhifi.com.au/products/lenovo-yoga-slim-7-14-wuxga-oled-copilot-ai-pc-blue-laptop-snapdragon-x2-plus512gb-16gb|$1499.00",
       "ts": 1798041656656
     },
@@ -199,6 +195,10 @@
     {
       "key": "jbhifi|https://www.jbhifi.com.au/products/jbl-cove-p1-connected-wifi-speaker-black|$599.00",
       "ts": 1798562926829
+    },
+    {
+      "key": "ozbargain|https://www.ozbargain.com.au/node/991077|",
+      "ts": 1798595609490
     }
   ]
 }
