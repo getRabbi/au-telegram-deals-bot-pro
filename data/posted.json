@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "key": "jbhifi|https://www.jbhifi.com.au/products/google-tv-streamer-4k|$148.00",
-      "ts": 1798247509949
-    },
-    {
-      "key": "ozbargain|https://www.ozbargain.com.au/node/990534|",
-      "ts": 1798247515080
-    },
-    {
       "key": "ozbargain|https://www.ozbargain.com.au/node/990636|",
       "ts": 1798270276104
     },
@@ -231,6 +223,10 @@
     {
       "key": "amazonau|b0h6fpk712|$2990",
       "ts": 1798822961951
+    },
+    {
+      "key": "ozbargain|https://www.ozbargain.com.au/node/991362|",
+      "ts": 1798855204421
     }
   ]
 }
